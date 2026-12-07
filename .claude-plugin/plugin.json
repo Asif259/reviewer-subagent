@@ -1,0 +1,5 @@
+{
+  "name": "reviewers",
+  "version": "0.1.1",
+  "description": "Two read-only reviewer subagents: code-reviewer (correctness bugs in a git diff) and prose-reviewer (unclear, unsupported or wrong statements in a document)."
+}

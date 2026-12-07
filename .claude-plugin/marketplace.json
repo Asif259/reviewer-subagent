@@ -1,0 +1,11 @@
+{
+  "name": "reviewer-subagent",
+  "owner": { "name": "reviewer-subagent" },
+  "plugins": [
+    {
+      "name": "reviewers",
+      "source": "./",
+      "description": "code-reviewer and prose-reviewer subagents."
+    }
+  ]
+}
