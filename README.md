@@ -14,10 +14,10 @@ claude plugin marketplace add /path/to/reviewer-subagent
 claude plugin install reviewers@reviewer-subagent
 ```
 
-From GitHub, once the repo is pushed:
+From GitHub:
 
 ```bash
-claude plugin marketplace add <owner>/<repo>
+claude plugin marketplace add Asif259/reviewer-subagent
 claude plugin install reviewers@reviewer-subagent
 ```
 
